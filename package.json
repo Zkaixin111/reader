@@ -1,0 +1,23 @@
+{
+  "name": "novel-reader",
+  "version": "1.0.0",
+  "description": "网文阅读器 - 一个纯本地、零依赖后端的 TXT 小说阅读桌面应用（Electron）",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server.js",
+    "package:win": "electron-packager . 网文阅读器 --platform=win32 --arch=x64 --icon=icon.ico --overwrite --ignore=\"/(node_modules|dist|data|bin|\\.git)/\""
+  },
+  "keywords": [
+    "electron",
+    "novel-reader",
+    "txt-reader",
+    "desktop"
+  ],
+  "author": "Zkaixin111",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "28.3.3",
+    "electron-packager": "^17.1.2"
+  }
+}

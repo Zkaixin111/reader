@@ -1,0 +1,18 @@
+# 依赖与构建产物
+node_modules/
+dist/
+bin/
+
+# 用户数据（书籍、阅读进度、书签）—— 属于个人隐私，绝不入库
+data/
+*.txt.bak
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 日志
+*.log
+npm-debug.log*
